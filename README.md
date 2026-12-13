@@ -204,18 +204,7 @@ A Gradio page with a drawing canvas:
 
 ---
 
-## Team
 
-| Member | Part |
-|---|---|
-| | 01 Preprocessing |
-| | 02 Baseline MLP |
-| | 03 Paper CNN |
-| | 04 Bonus on AHAWP |
-| | 05 Bonus on Hijja |
-| | 06 Demo, README |
-
----
 
 ## References
 
