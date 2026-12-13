@@ -1,0 +1,10 @@
+Dataset,Model,Notebook,Runs,Accuracy,Accuracy std,Precision,Recall,F1,Macro F1,Parameters
+AHAWP,Baseline MLP,02,seed 42,73.41,,73.62,73.41,73.38,73.54,297618
+AHAWP,Paper CNN (ours),03,seed 42,93.78,,93.84,93.78,93.78,93.60,5099026
+AHAWP,Paper CNN (ours),04,mean of 3 seeds,94.02,0.14,94.09,94.02,94.01,93.82,5099026
+AHAWP,Improved CNN (ours),04,mean of 3 seeds,97.45,0.02,97.46,97.45,97.45,97.29,1182162
+Hijja,Paper CNN (published),paper,best of 10,88.00,,87.88,87.81,87.80,87,
+Hijja,Paper CNN dropout 0.8 (ours),05,mean of 3 seeds,83.03,0.17,84.26,83.03,83.10,82.58,5104669
+Hijja,Paper CNN dropout 0.2 (ours),05,mean of 3 seeds,87.00,0.22,87.19,87.00,86.97,86.37,5104669
+Hijja,Improved CNN (ours),05,mean of 3 seeds,92.97,0.12,93.02,92.97,92.97,92.48,1183581
+AHCD,Paper CNN (published),paper,best of 10,97.00,,96.78,96.73,96.73,97,
